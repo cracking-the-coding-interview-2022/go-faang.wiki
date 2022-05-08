@@ -7,8 +7,8 @@
 - [카테고리별 좋은 문제 리스트](https://seanprashad.com/leetcode-patterns/)
 
 ## 1주차 
-    - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1차-1) 
-        - 문제1
-        - 문제2
-        - 문제3
-    - [질문](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1차-질문) 
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1차-1) 
+    - 문제1
+    - 문제2
+    - 문제3
+- [질문](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1차-질문) 
