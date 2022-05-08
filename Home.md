@@ -7,8 +7,9 @@
 - [카테고리별 좋은 문제 리스트](https://seanprashad.com/leetcode-patterns/)
 
 ## 1주차 
-- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1차-1) 
-    - 문제1
-    - 문제2
-    - 문제3
+- [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1) 
+- [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-2) 
+- [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-3) 
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-4) 
+    - [513. Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/)
 - [질문](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1차-질문) 
