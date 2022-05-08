@@ -8,8 +8,11 @@
 
 ## 1주차 
 - [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1) 
+    - 문제
 - [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-2) 
+    - 문제
 - [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-3) 
+    - 문제
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-4) 
     - [513. Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/)
 - [질문](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1차-질문) 
