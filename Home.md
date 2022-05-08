@@ -4,6 +4,7 @@
 - [벌금 내역](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/벌금내역)
 - [카테고리별 문제 리스트](https://github.com/LeetCode-Study-Team/solutions/wiki/카테고리별문제리스트)
 - [Cracking Coding Interview 리트코드 문제](https://leetcode.com/discuss/general-discussion/1152824/cracking-the-coding-interview-6th-edition-in-leetcode)
+- [카테고리별 좋은 문제 리스트](https://seanprashad.com/leetcode-patterns/)
 
 ## 1주차 
 - 1차
