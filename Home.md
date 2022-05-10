@@ -11,8 +11,9 @@
     - 문제
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-2) 
     - 불참
-- [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-3) 
-    - 문제
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-3) 
+    - [198. House Robber]
+(https://leetcode.com/problems/house-robber/description/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-4) 
     - [513. Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/)
 - [질문](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-질문) 
