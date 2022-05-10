@@ -8,7 +8,7 @@
 
 ## 1주차 
 - [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1) 
-    - 문제
+    - [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-2) 
     - 불참
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-3) 
