@@ -10,7 +10,7 @@
 - [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1) 
     - 문제
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-2) 
-    - 문제
+    - 불참
 - [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-3) 
     - 문제
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-4) 
