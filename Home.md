@@ -7,7 +7,7 @@
 - [카테고리별 좋은 문제 리스트](https://seanprashad.com/leetcode-patterns/)
 
 ## 1주차 
-- [이름](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-1) 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-이경근) 
     - [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-2) 
     - 불참
