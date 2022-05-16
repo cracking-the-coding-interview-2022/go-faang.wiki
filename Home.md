@@ -16,3 +16,10 @@
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-4) 
     - [513. Find Bottom Left Tree Value](https://leetcode.com/problems/find-bottom-left-tree-value/)
 - [질문](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-질문) 
+
+## 2주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-이경근) 
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-2) 
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-3) 
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-4) 
+    - [2266. Count Number of Texts](https://leetcode.com/problems/count-number-of-texts/)
