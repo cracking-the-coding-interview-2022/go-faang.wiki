@@ -20,6 +20,8 @@
 ## 2주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-이경근) 
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-2) 
+    - [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/)
+    - [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-3) 
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-4) 
     - [2266. Count Number of Texts](https://leetcode.com/problems/count-number-of-texts/)
