@@ -19,6 +19,7 @@
 
 ## 2주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-이경근) 
+    - [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-2) 
     - [150. Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/)
     - [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/)
