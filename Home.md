@@ -27,3 +27,15 @@
     - [64. Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/2주차-4) 
     - [2266. Count Number of Texts](https://leetcode.com/problems/count-number-of-texts/)
+
+
+
+## 3주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-이경근) 
+    - 
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-정석환) 
+    - 
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-고태희) 
+    - 
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-김유철) 
+    - [18. 4Sum](https://leetcode.com/problems/4sum/)
