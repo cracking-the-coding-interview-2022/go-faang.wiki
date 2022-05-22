@@ -32,10 +32,10 @@
 
 ## 3주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-이경근) 
-    - 
+    - ㅁ
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-정석환) 
-    - 
+    - ㅁ
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-고태희) 
-    - 
+    - ㅁ
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-김유철) 
     - [18. 4Sum](https://leetcode.com/problems/4sum/)
