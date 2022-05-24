@@ -38,4 +38,4 @@
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-고태희) 
     - ㅁ
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-김유철) 
-    - [18. 3sum](https://leetcode.com/problems/3sum/solution/)
+    - [15. 3sum](https://leetcode.com/problems/3sum/solution/)
