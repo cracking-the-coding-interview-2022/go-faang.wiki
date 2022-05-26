@@ -32,7 +32,8 @@
 
 ## 3주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-이경근) 
-    - ㅁ
+    - [637. Average of Levels in Binary Tree](https://leetcode.com/problems/average-of-levels-in-binary-tree/)
+    - [111. Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-정석환) 
     - [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-고태희) 
