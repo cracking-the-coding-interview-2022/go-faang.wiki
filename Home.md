@@ -40,3 +40,14 @@
     - ㅁ
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-김유철) 
     - [15. 3sum](https://leetcode.com/problems/3sum/solution/)
+
+
+## 4주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-이경근) 
+    - ㅁ
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-정석환) 
+    - ㅁ
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-고태희) 
+    - ㅁ
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-김유철) 
+    - [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
