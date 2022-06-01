@@ -46,7 +46,7 @@
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-이경근) 
     - ㅁ
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-정석환) 
-    - ㅁ
+    - [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-고태희) 
     - ㅁ
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-김유철) 
