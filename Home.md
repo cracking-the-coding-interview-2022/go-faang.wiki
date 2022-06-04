@@ -37,7 +37,7 @@
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-정석환) 
     - [199. Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-고태희) 
-    - ㅁ
+    - 불참
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/3주차-김유철) 
     - [15. 3sum](https://leetcode.com/problems/3sum/solution/)
 
@@ -48,6 +48,6 @@
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-정석환) 
     - [424. Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-고태희) 
-    - ㅁ
+    - [277. Find the Celebrity](https://leetcode.com/problems/find-the-celebrity/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-김유철) 
     - [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
