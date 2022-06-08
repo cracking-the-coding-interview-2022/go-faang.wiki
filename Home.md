@@ -52,7 +52,7 @@
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/4주차-김유철) 
     - [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)
 
-## 4주차 
+## 5주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-이경근) 
     - a
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-정석환) 
