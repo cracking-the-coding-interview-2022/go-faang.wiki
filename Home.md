@@ -58,6 +58,6 @@
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-정석환) 
     - [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-고태희) 
-    - a
+    - [841. Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-김유철) 
     - [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)
