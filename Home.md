@@ -60,4 +60,4 @@
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-김유철) 
-    - [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
+    - [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)
