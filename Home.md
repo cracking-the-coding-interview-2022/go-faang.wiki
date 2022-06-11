@@ -54,7 +54,7 @@
 
 ## 5주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-이경근) 
-    - a
+    - [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-정석환) 
     - [875. Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-고태희) 
