@@ -61,3 +61,13 @@
     - [841. Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/5주차-김유철) 
     - [2. Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)
+
+## 6주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-이경근) 
+    - a
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-정석환) 
+    - a
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-고태희) 
+    - a
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-김유철) 
+    - [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/)
