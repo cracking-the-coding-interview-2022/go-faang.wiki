@@ -70,4 +70,4 @@
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-김유철) 
-    - [1584. Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/)
+    - [1202. Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/)
