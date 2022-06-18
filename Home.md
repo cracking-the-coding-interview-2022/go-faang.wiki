@@ -66,7 +66,7 @@
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-이경근) 
     - [2096. Step-By-Step Directions From a Binary Tree Node to Another](https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-정석환) 
-    - a
+    - [200. Number of Islands](https://leetcode.com/problems/number-of-islands/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-고태희) 
     - [2181. Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-김유철) 
