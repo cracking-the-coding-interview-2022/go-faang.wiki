@@ -72,3 +72,20 @@
     - [2181. Merge Nodes in Between Zeros](https://leetcode.com/problems/merge-nodes-in-between-zeros/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-김유철) 
     - [1202. Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/)
+
+
+## 7주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-이경근) 
+    - a
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-정석환) 
+    - a
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-고태희) 
+    - a
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/6주차-김유철) 
+    - [1202. Smallest String With Swaps](https://leetcode.com/problems/bomb-enemy/)
+
+
+
+
+
+
