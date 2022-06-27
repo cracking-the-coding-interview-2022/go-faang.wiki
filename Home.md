@@ -92,7 +92,7 @@
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-김유철) 
-    - [888. Fair Candy Swap](https://leetcode.com/problems/fair-candy-swap/)
+    - [146. LRU Cache](https://leetcode.com/problems/lru-cache/)
 
 
 
