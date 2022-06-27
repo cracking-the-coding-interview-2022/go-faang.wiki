@@ -84,6 +84,15 @@
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-김유철) 
     - [1202. Smallest String With Swaps](https://leetcode.com/problems/bomb-enemy/)
 
+## 8주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-이경근) 
+    - a
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-정석환) 
+    - a
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-고태희) 
+    - a
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-김유철) 
+    - [79. Word Search](https://leetcode.com/problems/word-search/)
 
 
 
