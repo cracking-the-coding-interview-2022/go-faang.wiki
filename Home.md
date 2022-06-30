@@ -85,13 +85,13 @@
     - [1202. Smallest String With Swaps](https://leetcode.com/problems/bomb-enemy/)
 
 ## 8주차 
-- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-이경근) 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-이경근) 
     - a
-- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-정석환) 
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-정석환) 
     - a
-- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-고태희) 
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-고태희) 
     - a
-- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-김유철) 
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-김유철) 
     - [146. LRU Cache](https://leetcode.com/problems/lru-cache/)
 
 
