@@ -88,7 +88,7 @@
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-이경근) 
     - a
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-정석환) 
-    - a
+    - [57. Insert Interval](https://leetcode.com/problems/insert-interval/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-김유철) 
