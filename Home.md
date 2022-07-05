@@ -94,6 +94,16 @@
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-김유철) 
     - [146. LRU Cache](https://leetcode.com/problems/lru-cache/)
 
+## 9주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-이경근) 
+    - a
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-정석환) 
+    - 불참
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-고태희) 
+    - a
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-김유철) 
+    - a
+
 
 
 
