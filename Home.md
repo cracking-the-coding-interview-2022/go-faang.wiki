@@ -90,7 +90,7 @@
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-정석환) 
     - [57. Insert Interval](https://leetcode.com/problems/insert-interval/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-고태희) 
-    - a
+    - 불참
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-김유철) 
     - [146. LRU Cache](https://leetcode.com/problems/lru-cache/)
 
@@ -100,7 +100,7 @@
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-정석환) 
     - 불참
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-고태희) 
-    - a
+    - [99. Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-김유철) 
     - [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)
 
