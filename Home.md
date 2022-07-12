@@ -108,7 +108,7 @@
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-이경근) 
     - a
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-정석환) 
-    - a
+    - [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-김유철) 
