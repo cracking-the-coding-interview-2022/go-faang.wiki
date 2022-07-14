@@ -112,7 +112,7 @@
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-김유철) 
-    - a
+    - [210. Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)
 
 
 
