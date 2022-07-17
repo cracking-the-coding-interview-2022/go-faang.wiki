@@ -76,7 +76,7 @@
 
 ## 7주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-이경근) 
-    - a
+    - 불참
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-정석환) 
     - [55. Jump Game](https://leetcode.com/problems/jump-game/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/7주차-고태희) 
@@ -86,7 +86,7 @@
 
 ## 8주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-이경근) 
-    - a
+    - 구글 문제 리뷰 예정이었는데..
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-정석환) 
     - [57. Insert Interval](https://leetcode.com/problems/insert-interval/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/8주차-고태희) 
@@ -96,7 +96,7 @@
 
 ## 9주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-이경근) 
-    - a
+    - 구글 문제 리뷰
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-정석환) 
     - 불참
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/9주차-고태희) 
@@ -105,8 +105,8 @@
     - [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)
 
 ## 10주차 
-- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-이경근) 
-    - a
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-이경근) [
+    - [124. Binary Tree Maximum Path Sum]](https://leetcode.com/problems/binary-tree-maximum-path-sum/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-정석환) 
     - [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-고태희) 
