@@ -108,7 +108,7 @@
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-이경근)
     - [124. Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-정석환) 
-    - [416. Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/)
+    - 블룸버그 문제 리뷰
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-고태희) 
     - [394. Decode String](https://leetcode.com/problems/decode-string/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/10주차-김유철) 
