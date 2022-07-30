@@ -122,8 +122,16 @@
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/11주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/11주차-김유철) 
+    - 불참
+
+## 12주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-이경근)
+    - a
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-정석환) 
+    - a
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-고태희) 
+    - a
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-김유철) 
     - [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
-
-
 
 
