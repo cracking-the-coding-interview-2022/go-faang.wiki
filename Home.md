@@ -128,7 +128,8 @@
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-이경근)
     - a
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-정석환) 
-    - a
+    - [118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)
+    - [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-김유철) 
