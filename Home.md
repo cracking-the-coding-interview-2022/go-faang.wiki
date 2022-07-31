@@ -126,7 +126,7 @@
 
 ## 12주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-이경근)
-    - a
+    - 구글 모의면접
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-정석환) 
     - [118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)
     - [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)
