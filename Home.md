@@ -131,7 +131,7 @@
     - [118. Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/)
     - [560. Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-고태희) 
-    - a
+    - [272. Closest Binary Search Tree Value II](https://leetcode.com/problems/closest-binary-search-tree-value-ii/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-김유철) 
     - [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
 
