@@ -136,12 +136,13 @@
     - [435. Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
 
 ## 13주차 
-- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-이경근)
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/13주차-이경근)
     - ㅁ
-- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-정석환) 
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/13주차-정석환) 
     - ㅁ
-- [고태희 (프리미엄 문제여서 문제 스크린샷 첨부했습니다.)](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-고태희) 
+- [고태희 (프리미엄 문제여서 문제 스크린샷 첨부했습니다.)](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/13주차-고태희) 
     - ㅁ
-- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/12주차-김유철) 
-    - ㅁ
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/13주차-김유철) 
+    - [207. Course Schedule](https://leetcode.com/problems/course-schedule/)
+
 
