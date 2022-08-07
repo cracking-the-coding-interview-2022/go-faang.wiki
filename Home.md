@@ -137,7 +137,8 @@
 
 ## 13주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/13주차-이경근)
-    - ㅁ
+    - [235. Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)
+    - [208. Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/)
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/13주차-정석환) 
     - ㅁ
 - [고태희 (프리미엄 문제여서 문제 스크린샷 첨부했습니다.)](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/13주차-고태희) 
