@@ -154,5 +154,5 @@
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-김유철) 
-    - a
+    - [207. Course Schedule](https://leetcode.com/problems/course-schedule/)
 
