@@ -150,7 +150,7 @@
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-이경근)
     - a
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-정석환) 
-    - a
+    - [139. Word Break](https://leetcode.com/problems/word-break/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-고태희) 
     - a
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-김유철) 
