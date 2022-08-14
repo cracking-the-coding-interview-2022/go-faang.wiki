@@ -152,7 +152,7 @@
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-정석환) 
     - [139. Word Break](https://leetcode.com/problems/word-break/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-고태희) 
-    - a
+    - [417. Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/14주차-김유철) 
     - [207. Course Schedule](https://leetcode.com/problems/course-schedule/)
 
