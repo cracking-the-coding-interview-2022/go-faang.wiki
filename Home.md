@@ -162,7 +162,7 @@
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/15주차-정석환) 
     - a
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/15주차-고태희) 
-    - a
+    - [1423. Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/15주차-김유철) 
     - a
 
