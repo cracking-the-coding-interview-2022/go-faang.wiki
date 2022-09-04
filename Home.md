@@ -174,5 +174,5 @@
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/16주차-고태희) 
     - [1423. Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/16주차-김유철) 
-    - a
+    - [시스코 3번 문제 같이 풀어봅시다](https://github.com/cracking-the-coding-interview-2022/CoTe/blob/main/src/Cisco/Cisco_Question.md)
 
