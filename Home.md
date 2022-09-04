@@ -166,3 +166,13 @@
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/15주차-김유철) 
     - a
 
+## 16주차 
+- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/16주차-이경근)
+    - a
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/16주차-정석환) 
+    - [134. Gas Station](https://leetcode.com/problems/gas-station/)
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/16주차-고태희) 
+    - [1423. Maximum Points You Can Obtain from Cards](https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/)
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/16주차-김유철) 
+    - a
+
