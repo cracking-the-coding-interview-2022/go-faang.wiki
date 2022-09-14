@@ -187,11 +187,11 @@
     - [740. Delete and Earn](https://leetcode.com/problemset/all/?search=earn+and+delete&page=1)
 
 ## 18주차 
-- [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/17주차-이경근)
+- 이경근
     - a
-- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/17주차-정석환) 
+- 정석환
     - a
-- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/17주차-고태희) 
+- 고태희
     - a
-- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/17주차-김유철) 
+- 김유철
     - [413. Arithmetic Slices](https://leetcode.com/problems/arithmetic-slices/)
