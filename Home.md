@@ -190,7 +190,7 @@
 - 이경근
     - a
 - 정석환
-    - a
+    - [846. Hand of Straights](https://leetcode.com/problems/hand-of-straights/)
 - 고태희
     - a
 - 김유철
