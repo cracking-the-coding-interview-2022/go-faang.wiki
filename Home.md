@@ -192,6 +192,6 @@
 - [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/18주차-정석환) 
     - [846. Hand of Straights](https://leetcode.com/problems/hand-of-straights/)
 - [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/18주차-고태희) 
-    - a
+    - [413. Arithmetic Slices](https://school.programmers.co.kr/learn/courses/30/lessons/12979)
 - [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/18주차-김유철) 
-    - [413. Arithmetic Slices](https://leetcode.com/problems/arithmetic-slices/)
+    - [지난번 라우터 문제와 비슷하지만 변형된 문제 (프로그래머스 문제)](https://leetcode.com/problems/arithmetic-slices/)
