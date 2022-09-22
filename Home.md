@@ -14,7 +14,7 @@
     - [599. Minimum Index Sum of Two Lists
 ](https://leetcode.com/problems/minimum-index-sum-of-two-lists/)
 
-### ------------------------- 위에다 추가하기 -----------------------------
+### ------------------------- 위로 추가합시다 -----------------------------
 
 ## 1주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-이경근) 
