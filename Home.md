@@ -5,6 +5,16 @@
 - [카테고리별 문제 리스트](https://github.com/LeetCode-Study-Team/solutions/wiki/카테고리별문제리스트)
 - [Cracking Coding Interview 대응 리트코드 문제](https://leetcode.com/discuss/general-discussion/1152824/cracking-the-coding-interview-6th-edition-in-leetcode)
 - [카테고리별 좋은 문제 리스트](https://seanprashad.com/leetcode-patterns/)
+## 19주차 
+- [정석환](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-2) 
+    - a
+- [고태희](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-3) 
+    - a
+- [김유철](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-4) 
+    - [599. Minimum Index Sum of Two Lists
+](https://leetcode.com/problems/minimum-index-sum-of-two-lists/)
+
+### ------------------------- 위에다 추가하기 -----------------------------
 
 ## 1주차 
 - [이경근](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/1주차-이경근) 
