@@ -1,4 +1,4 @@
-* 
+
 ## 0주차 들어가기 
 - [스터디 진행 방식](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/스터디-진행방식)
 - [벌금 내역](https://github.com/cracking-the-coding-interview-2022/go-faang/wiki/벌금내역)
